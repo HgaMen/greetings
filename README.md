@@ -18,8 +18,8 @@ Aquí tienes en ejemplo de cómo utilizar el paquete en tu código:
 package main
 
 import (
-    "gmt"
-    "github.com/HgaMen/gretings"
+    "fmt"
+    "github.com/HgaMen/greetings"
 )
 
 func main() {
