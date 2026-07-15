@@ -7,7 +7,7 @@ Este pauite proporciona una forma simple de obtener saludos personalizados en Go
 Ejecuta el siguiente comando para instalar el paquete:
 
 ```bach
-go get github.com/HgaMen/gretings
+go get -u github.com/HgaMen/greetings
 ```
 
 ## Uso
