@@ -1,0 +1,38 @@
+# Saludos en Go
+
+Este pauite proporciona una forma simple de obtener saludos personalizados en Go.
+
+## Instalación
+
+Ejecuta el siguiente comando para instalar el paquete:
+
+```bach
+go get github.com/HgaMen/gretings
+```
+
+## Uso
+
+Aquí tienes en ejemplo de cómo utilizar el paquete en tu código:
+
+```go
+package main
+
+import (
+    "gmt"
+    "github.com/HgaMen/gretings"
+)
+
+func main() {
+    message, err := greetings.Hello("Héctor")
+
+    if err != nil {
+        fmt.Println("Ocurrió un error:", err)
+        return
+    }
+
+    fmt.Println(message)
+}
+```
+
+Este ejemplo impirta el paquete github.com/HgaMen/gretings y llama a la función Hello para obtener un
+saludo personalizado. Si ocurre un error, se imprime un mensaje de error.
